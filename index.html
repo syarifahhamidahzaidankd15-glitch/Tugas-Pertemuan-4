@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Pribadi</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. Semantic Tag: Header & Navigasi -->
+    <header>
+        <h1>Portofolio Pribadi</h1>
+        <nav>
+            <ul class="nav-list">
+                <li><a href="#hero">Beranda</a></li>
+                <li><a href="#about">Tentang Saya</a></li>
+                <li><a href="#skills">Daftar Skill</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
+        </nav> <button id="btn-tema" class="btn-theme">🌙 Mode Gelap</button>
+    </header>
+
+    <hr>
+
+    <!-- 1. Semantic Tag: Main -->
+    <main class="container">
+
+        <!-- 2. Hero Section: Nama, Tagline, dan Foto Profil -->
+        <section id="hero" class="hero-section">
+            <h2>Halo, Saya Syarifah Hamidah Zaidan</h2>
+            <p><strong>Mahasiswa Sistem Informasi & Calon Web Developer</strong></p> 
+            <!-- Pastikan nama file gambar sesuai dengan yang ada di foldermu -->
+            <img src="Foto Hamidah.jpeg" alt="Foto Profil Saya" class="profile-img" width="150" height="150">
+        </section>
+
+        <hr>
+<section id="projects" class="card-section">
+            <h2>Proyek Saya</h2>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <h3>Website Portofolio HTML</h3>
+                    <p>Halaman web portofolio pribadi pertama menggunakan semantic HTML5.</p>
+                    <a href="https://github.com/syarifahhamidahzaidankd15-glitch/Tugas-Pertemuan-2" target="_blank" class="btn-link">Lihat Proyek</a>
+                </article>
+                <article class="project-card">
+                    <h3>Aplikasi Kalkulator Java</h3>
+                    <p>Program perhitungan aritmatika sederhana berbasis console.</p>
+                    <a href="#projects" class="btn-link">Lihat Proyek</a>
+                </article>
+                <article class="project-card">
+                    <h3>Desain UI Katalog Kampus</h3>
+                    <p>Rancangan tampilan antarmuka informasi kegiatan mahasiswa.</p>
+                    <a href="#projects" class="btn-link">Lihat Proyek</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- 3. About Section: Paragraf singkat mengenai diri atau motivasi belajar -->
+        <section id="about" class="card-section">
+            <h2>Tentang Saya</h2>
+            <p>
+                Perkenalkan, saya Syarifah Hamidah Zaidan. Saat ini saya sedang mempelajari Web Development di HITLAB. 
+                Motivasi saya belajar web development adalah untuk memahami cara kerja sebuah website dari nol dan mampu membangun aplikasi web yang bermanfaat di masa depan.
+            </p>
+        </section>
+
+        <hr>
+
+        <!-- 4. Tabel Skill: Kolom No, Nama Skill, dan Tingkat Kemahiran -->
+        <section id="skills" class="card-section skill-card">
+            <h2>Daftar Skill</h2>
+            <table border="1" cellpadding="8" cellspacing="0">
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>Nama Skill</th>
+                        <th>Tingkat Kemahiran</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>HTML Fundamentals</td>
+                        <td>Basic</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Java Programming</td>
+                        <td>Basic</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Microsoft Office (Word & Excel)</td>
+                        <td>Intermediate</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <hr>
+
+        <!-- 5. Form Kontak: Input Nama, Email, Pesan (semua pakai atribut required), dan Tombol Submit -->
+        <section id="contact" class="card-section">
+            <h2>Hubungi Saya</h2>
+            <form id="form-kontak" action="#" method="post" class="contact-form">
+                <div>
+                    <label for="nama">Nama:</label><br>
+                    <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda" required>
+                </div>
+                <br>
+
+                <div>
+                    <label for="email">Email:</label><br>
+                    <input type="email" id="email" name="email" placeholder="contoh@email.com" required>
+                </div>
+                <br>
+
+                <div>
+                    <label for="pesan">Pesan:</label><br>
+                    <textarea id="pesan" name="pesan" rows="4" cols="40" placeholder="Tulis pesan Anda di sini..." required></textarea>
+                </div>
+                <br>
+
+                <button type="submit">Submit</button>
+            </form>
+<p id="konfirmasi" class="pesan-konfirmasi"></p>
+        </section>
+
+    </main>
+
+    <hr>
+
+    <!-- 1. Semantic Tag: Footer -->
+    <footer>
+        <p>&copy; 2026 Syarifah Hamidah Zaidan. Dibuat untuk Tugas Pertemuan 2 Web Development - HITLAB.</p>
+    </footer>
+<script src="script.js"></script>
+</body>
+</html>
